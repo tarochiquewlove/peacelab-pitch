@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PeaceLab Psychological Hub — Investor & Entrepreneurship Business Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FDF8F5',
+            blush: '#FDF0F6',
+            skysoft: '#EAF1FB',
+            peaceblue: '#4A77C5',
+            peacebluedark: '#355C9E',
+            peacepink: '#EC8FB9',
+            peacepinkdark: '#D46A9C',
+            ink: '#1E293B',
+            muted: '#475569'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FDF8F5;
+      color: #1E293B;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .font-praise {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+    .pill-pink {
+      background: linear-gradient(135deg, #F4A5C8 0%, #EC8FB9 100%);
+      color: #FFFFFF;
+    }
+    .card-soft {
+      background: #FFFFFF;
+      border: 1px solid #EFE4EA;
+      box-shadow: 0 10px 30px -12px rgba(74, 119, 197, 0.08);
+    }
+    .card-blue {
+      background: linear-gradient(180deg, #F6F9FE 0%, #FFFFFF 100%);
+      border: 1px solid #DCE7F7;
+    }
+    .card-pink {
+      background: linear-gradient(180deg, #FEF5F9 0%, #FFFFFF 100%);
+      border: 1px solid #F7DCE9;
+    }
+    .hairline-rule {
+      height: 1px;
+      background: linear-gradient(90deg, #4A77C5 0%, #EC8FB9 65%, transparent 100%);
+    }
+    input[type="range"] {
+      accent-color: #4A77C5;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-peacepink/30 selection:text-ink">
+
+  <!-- Sticky Single-Line Navigation -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-peacepink/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <svg class="w-6 h-6 text-peaceblue" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+        </svg>
+        <span class="font-praise text-2xl font-semibold text-peacebluedark tracking-tight">PeaceLab</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-muted">
+        <a href="#story" class="hover:text-peaceblue transition-colors">Story &amp; Third Place</a>
+        <a href="#market" class="hover:text-peaceblue transition-colors">Market &amp; Survey</a>
+        <a href="#competitors" class="hover:text-peaceblue transition-colors">Competitors</a>
+        <a href="#business-model" class="hover:text-peaceblue transition-colors">Business Model</a>
+        <a href="#financials" class="hover:text-peaceblue transition-colors">Financials &amp; Cash Flow</a>
+        <a href="#roadmap" class="hover:text-peaceblue transition-colors">Risks &amp; Team</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg border border-peacepink/30 text-peacebluedark" aria-label="Toggle Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-peacepink/20 bg-cream px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#story" class="block py-1.5 text-muted hover:text-peaceblue">Story &amp; Third Place</a>
+      <a href="#market" class="block py-1.5 text-muted hover:text-peaceblue">Market &amp; Survey</a>
+      <a href="#competitors" class="block py-1.5 text-muted hover:text-peaceblue">Competitors</a>
+      <a href="#business-model" class="block py-1.5 text-muted hover:text-peaceblue">Business Model</a>
+      <a href="#financials" class="block py-1.5 text-muted hover:text-peaceblue">Financials &amp; Cash Flow</a>
+      <a href="#roadmap" class="block py-1.5 text-muted hover:text-peaceblue">Risks &amp; Team</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+
+    <!-- Editorial Hero (Praise Specimen + Blue-Pink Illustration Vibe) -->
+    <section class="pt-10 pb-14 lg:pt-14 lg:pb-20">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted mb-4">
+        <div>PROUDLY PRESENTS<br><span class="text-peacebluedark">INVESTOR BUSINESS PLAN</span></div>
+        <div>ENTREPRENEURSHIP CAPSTONE<br><span class="text-peacebluedark">ALMATY, KAZAKHSTAN</span></div>
+        <div>ASSESSMENT LEAD<br><span class="text-peacebluedark">AKSHOLPAN SAPAROVA</span></div>
+        <div class="flex items-start justify-between">
+          <div>IDEA AUTHOR<br><span class="text-peacebluedark">ZHANAR MURATOVA</span></div>
+          <svg class="w-7 h-7 text-peaceblue shrink-0 hidden sm:block" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+          </svg>
+        </div>
+      </div>
+      <div class="hairline-rule mb-8"></div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold pill-pink mb-5 shadow-sm">
+            <span>23 November 2026</span>
+            <span>&bull;</span>
+            <span>TOO (LLP) &bull; 4% Simplified Tax</span>
+          </span>
+          <h1 class="font-praise text-5xl sm:text-6xl lg:text-7xl font-semibold text-peacebluedark leading-[0.95] mb-5">
+            PeaceLab <span class="italic font-normal text-peacepinkdark">Psychological Hub</span>
+          </h1>
+          <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl mb-7">
+            A capital-light, bilingual (Kazakh &amp; Russian) community hub and "third place" in Almaty that lowers the financial and emotional barrier to mental health support—bridging 5,000 KZT group workshops into confidential 1-on-1 therapy.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#financials" class="px-5 py-3 rounded-full bg-peaceblue text-white text-sm font-semibold hover:bg-peacebluedark transition-colors shadow-sm">
+              Explore Financial Plan &amp; Cash Flow
+            </a>
+            <a href="#market" class="px-5 py-3 rounded-full bg-white text-peacebluedark border border-peaceblue/25 text-sm font-semibold hover:bg-blush transition-colors">
+              View Market &amp; N=85 Survey
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive Snapshot Card -->
+        <div class="lg:col-span-5">
+          <div class="card-soft rounded-3xl p-6 sm:p-7 relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-36 h-36 rounded-full bg-peacepink/15 blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-10 -left-10 w-36 h-36 rounded-full bg-peaceblue/15 blur-2xl pointer-events-none"></div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-peaceblue">Executive Snapshot</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-blush text-peacepinkdark">100% Bootstrapped</span>
+            </div>
+            <div class="grid grid-cols-2 gap-4 mb-5">
+              <div class="p-3.5 rounded-2xl bg-skysoft/70 border border-peaceblue/15">
+                <div class="text-xs text-muted">Initial Seed Capital</div>
+                <div class="font-praise text-2xl sm:text-3xl font-bold text-peacebluedark">450–500k KZT</div>
+                <div class="text-[11px] text-muted">6 founders &bull; 75–85k each</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-blush/80 border border-peacepink/25">
+                <div class="text-xs text-muted">Payback Period</div>
+                <div class="font-praise text-2xl sm:text-3xl font-bold text-peacepinkdark">2–3 Months</div>
+                <div class="text-[11px] text-muted">0 debt &bull; 0 permanent rent</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-blush/80 border border-peacepink/25">
+                <div class="text-xs text-muted">Y1 Conservative Rev.</div>
+                <div class="font-praise text-2xl sm:text-3xl font-bold text-peacepinkdark">16.13M KZT</div>
+                <div class="text-[11px] text-muted">96 events &bull; 648 sessions</div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-skysoft/70 border border-peaceblue/15">
+                <div class="text-xs text-muted">Y1 Net Profit (Base)</div>
+                <div class="font-praise text-2xl sm:text-3xl font-bold text-peacebluedark">2.33M KZT</div>
+                <div class="text-[11px] text-muted">14.5% net margin &bull; Up to 18.3%</div>
+              </div>
+            </div>
+            <p class="text-xs text-muted leading-relaxed">
+              Fixed OpEx is capped at <strong class="text-ink">130,000 KZT/month</strong> in Year 1. Venues are confirmed only 48 hours before each workshop once ticket pre-sales cover direct costs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Personal Hook + Third Place & Loneliness Epidemic -->
+    <section id="story" class="py-12 border-t border-peacepink/20">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold pill-pink mb-2">01 &bull; Problem &amp; Origin Story</span>
+          <h2 class="font-praise text-4xl sm:text-5xl font-semibold text-peacebluedark">Why PeaceLab Exists: From UNT Panic to a "Third Place"</h2>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6">
+        <!-- Zhanar Muratova's Personal Hook -->
+        <div class="lg:col-span-5 card-pink rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full bg-peacepink text-white flex items-center justify-center font-praise text-xl font-bold">ZM</div>
+              <div>
+                <div class="text-sm font-bold text-ink">Zhanar Muratova</div>
+                <div class="text-xs text-muted">Idea Author &amp; Co-Founder, PeaceLab</div>
+              </div>
+            </div>
+            <blockquote class="font-praise text-2xl sm:text-3xl italic text-peacebluedark leading-snug mb-4">
+              "During my graduation year, a panic attack struck me right in the middle of the UNT—the single most important exam for Kazakhstani graduates."
+            </blockquote>
+            <p class="text-sm text-muted leading-relaxed mb-3">
+              When Zhanar started psychotherapy back then, she discovered a painful truth: <strong class="text-ink">undergoing major character changes feels deeply lonely</strong>. Young people feel isolated, and local stigma leads many to believe that even needing psychotherapy "makes you psycho."
+            </p>
+            <p class="text-sm text-muted leading-relaxed">
+              Traditional clinics feel sterile and intimidating, while jumping straight into 1-on-1 therapy with a stranger feels too vulnerable and expensive. PeaceLab separates <em>"meeting a psychologist"</em> from <em>"starting therapy."</em>
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-peacepink/25 text-xs text-peacepinkdark font-semibold">
+            Proposed Solution: Weekly 5,000 KZT bilingual community workshops &rarr; trusted 12,000 / 20,000 KZT 1-on-1 sessions.
+          </div>
+        </div>
+
+        <!-- Loneliness Epidemic + Third Place + Local Proof -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="card-blue rounded-3xl p-6 sm:p-7">
+            <h3 class="font-praise text-2xl sm:text-3xl font-semibold text-peacebluedark mb-2">The Young-Adult Loneliness Epidemic &amp; Community Design</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              Our target group (aged 18–30) experienced COVID-19 lockdowns during adolescence—a critical stage for character formation (Einav &amp; Margalit, <em>Int J Environ Res Public Health</em>, May 2023). The <strong>2023 U.S. Surgeon General's Advisory</strong> declared loneliness a widespread epidemic, and research highlighted by <a href="https://news.harvard.edu/gazette/story/2021/02/young-adults-teens-loneliness-mental-health-coronavirus-covid-pandemic/" target="_blank" rel="noopener noreferrer" class="text-peaceblue underline font-semibold hover:text-peacebluedark">Harvard Gazette</a> &amp; Harvard University (May 2026) show that young adults lacking strong social connections often remain trapped in cycles of isolation—and that intentional community design and real-world social events can break that cycle.
+            </p>
+            <div class="grid sm:grid-cols-3 gap-3">
+              <div class="bg-white rounded-2xl p-3.5 border border-peaceblue/15">
+                <div class="text-xs font-bold text-peaceblue uppercase">Third Place Theory</div>
+                <div class="text-xs text-muted mt-1">Ray Oldenburg (1989) &amp; McMillan &amp; Chavis (1986): an informal social anchor outside home &amp; university/work that turns support into a habit.</div>
+              </div>
+              <div class="bg-white rounded-2xl p-3.5 border border-peaceblue/15">
+                <div class="text-xs font-bold text-peaceblue uppercase">Almaty Youth Scale</div>
+                <div class="text-xs text-muted mt-1"><strong>712,300</strong> residents aged 14–35 (~32% of Almaty, Youth Policy Dept. 2025); <strong>&gt;6,800</strong> received support in 2025 (Kazinform, 2026).</div>
+              </div>
+              <div class="bg-white rounded-2xl p-3.5 border border-peaceblue/15">
+                <div class="text-xs font-bold text-peaceblue uppercase">AITU Student Study</div>
+                <div class="text-xs text-muted mt-1"><strong>328 students</strong> at Astana IT University (<em>Frontiers in Education</em>, 2026) cited booking friction, confidentiality, and lack of trust.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- What We Actually Offer -->
+          <div class="card-pink rounded-2xl p-5">
+            <div class="text-xs font-bold uppercase tracking-wider text-peacepinkdark">What We Actually Offer</div>
+            <p class="text-sm text-muted mt-1 leading-relaxed">
+              We host informal, interactive <strong>1.5-to-2-hour evening and weekend events</strong> on psychology-related themes (stress management, burnout recovery circles, psychoeducational talks, guided book/film discussions, and art therapies) led by professional bilingual psychologists. Instead of facing a harsh awakening in a 1-on-1 session—feeling exposed and vulnerable with a complete stranger—guests get to know our therapists on neutral ground first, then choose whether to book a confidential 50-minute individual session.
+            </p>
+          </div>
+
+          <!-- Ethical & Clinical Boundaries -->
+          <div class="card-soft rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <div class="text-xs font-bold uppercase tracking-wider text-peacepinkdark">Clinical &amp; Ethical Guardrails</div>
+              <p class="text-sm text-muted mt-1">
+                All workshops and 1-on-1 sessions are delivered exclusively by <strong>3 certified bilingual psychologists</strong> (2 regular + 1 part-time) with verified degrees. PeaceLab provides non-medical psychological support and refers acute psychiatric cases directly to licensed medical facilities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Market Analysis & Primary Survey (N=85) -->
+    <section id="market" class="py-12 border-t border-peacepink/20">
+      <div class="mb-7">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold pill-pink mb-2">02 &bull; Market Research &amp; Evidence</span>
+        <h2 class="font-praise text-4xl sm:text-5xl font-semibold text-peacebluedark">Market Sizing (TAM / SAM / SOM) &amp; Primary Survey (N = 85)</h2>
+        <p class="text-sm text-muted mt-1 max-w-3xl">
+          Grounded in Almaty demographic records, Kazinform (2026) health data, and our November 2026 primary survey of 85 young adults in Almaty.
+        </p>
+      </div>
+
+      <!-- TAM / SAM / SOM Table -->
+      <div class="card-soft rounded-3xl p-6 mb-8 overflow-x-auto">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="font-praise text-2xl font-semibold text-peacebluedark">Table 4: Almaty Market Size Estimation</h3>
+          <span class="text-xs px-3 py-1 rounded-full bg-skysoft text-peacebluedark font-semibold">Conclusion: Trust &amp; conversion—not market size—are our constraints</span>
+        </div>
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-peaceblue/20 text-xs uppercase tracking-wider text-peacebluedark bg-skysoft/50">
+              <th class="py-3 px-4 rounded-tl-xl">Layer</th>
+              <th class="py-3 px-4">Calculation Basis</th>
+              <th class="py-3 px-4 rounded-tr-xl text-right">Estimated Size</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr>
+              <td class="py-3 px-4 font-semibold text-ink">Target Population (18–30)</td>
+              <td class="py-3 px-4 text-muted">712,300 residents aged 14–35 (32% of Almaty); assuming even age spread, 18–30 is ~59% of that band</td>
+              <td class="py-3 px-4 text-right font-bold text-peacebluedark">~420,000 people</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold text-ink">TAM (Ceiling)</td>
+              <td class="py-3 px-4 text-muted">420,000 &times; 47.1% who considered therapy (&approx;198,000 people) &times; 80,000 KZT (4 sessions &times; 20,000 KZT)</td>
+              <td class="py-3 px-4 text-right font-bold text-peacebluedark">~15.8 bn KZT (~$32M)</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold text-ink">SAM (Documented Floor)</td>
+              <td class="py-3 px-4 text-muted">6,800 young residents served in 2025 (Kazinform, 2026) &times; ~4 sessions &times; ~16,000 KZT blended price</td>
+              <td class="py-3 px-4 text-right font-bold text-peacebluedark">~435M KZT (~$0.9M)</td>
+            </tr>
+            <tr class="bg-blush/40">
+              <td class="py-3 px-4 font-semibold text-peacepinkdark">SOM (Our Plan)</td>
+              <td class="py-3 px-4 text-muted">Year 1 Conservative Plan: 16.1M KZT &rarr; Year 3 Conservative Plan: 34.0M KZT</td>
+              <td class="py-3 px-4 text-right font-bold text-peacepinkdark">3.7% &rarr; 7.8% of SAM (~0.2% TAM)</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-muted mt-3">
+          <strong>Methodological Caveats:</strong> Our survey used convenience sampling (92.9% aged 18–21; 68.2% full-time students, 24.7% studying &amp; working, 7.1% employed), so 47.1% represents an upper bound, while the 6,800 public report figure likely understates total paid private demand.
+        </p>
+      </div>
+
+      <!-- Interactive Survey Explorer (Figures 1, 2, 3) -->
+      <div class="card-soft rounded-3xl p-6 mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+          <div>
+            <h3 class="font-praise text-2xl sm:text-3xl font-semibold text-peacebluedark">Primary Survey Findings (N = 85, November 2026)</h3>
+            <p class="text-xs text-muted">Switch tabs to inspect format demand, employment-based willingness to pay, and therapy barriers.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist">
+            <button type="button" data-survey-tab="format" class="survey-tab-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-peaceblue text-white transition-all">
+              Format &amp; Event Interest
+            </button>
+            <button type="button" data-survey-tab="wtp" class="survey-tab-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-skysoft text-peacebluedark hover:bg-peaceblue/15 transition-all">
+              WTP by Employment
+            </button>
+            <button type="button" data-survey-tab="barriers" class="survey-tab-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-skysoft text-peacebluedark hover:bg-peaceblue/15 transition-all">
+              Consideration &amp; Barriers
+            </button>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7">
+            <div class="relative h-72 sm:h-80 w-full">
+              <canvas id="surveyChart"></canvas>
+            </div>
+          </div>
+          <div id="surveyInsights" class="lg:col-span-5 space-y-3 text-sm">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Porter's Five Forces (Table 5) -->
+      <div class="card-soft rounded-3xl p-6">
+        <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-4">Table 5: Industry Structure by Porter's Five Forces</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+          <div class="p-4 rounded-2xl bg-skysoft/60 border border-peaceblue/15">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold text-ink">Rivalry</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800">Medium</span>
+            </div>
+            <p class="text-xs text-muted">Providers exist across every price tier, but nobody owns the community-led entry point.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-skysoft/60 border border-peaceblue/15">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold text-ink">New Entrants</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-100 text-orange-800">Med-High</span>
+            </div>
+            <p class="text-xs text-muted">Formats and prices are easy to copy; an engaged bilingual community is not.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-blush/70 border border-peacepink/30">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold text-ink">Supplier Power</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">High</span>
+            </div>
+            <p class="text-xs text-muted">Qualified bilingual specialists are scarce and can take clients off-platform (mitigated by 70% split + non-solicitation).</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-skysoft/60 border border-peaceblue/15">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold text-ink">Buyer Power</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-100 text-orange-800">Med-High</span>
+            </div>
+            <p class="text-xs text-muted">Students are price-sensitive and switch easily—solved via 5k events and 10%-off bundles.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-blush/70 border border-peacepink/30">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold text-ink">Substitutes</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">High</span>
+            </div>
+            <p class="text-xs text-muted">Free AI chat tools, social media, peer support, and public clinics compete for the first step; real people in a room win.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Competitor Analysis -->
+    <section id="competitors" class="py-12 border-t border-peacepink/20">
+      <div class="mb-7">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold pill-pink mb-2">03 &bull; Competitor Analysis</span>
+        <h2 class="font-praise text-4xl sm:text-5xl font-semibold text-peacebluedark">Almaty Competitor Benchmark &amp; Honest Positioning</h2>
+      </div>
+
+      <div class="card-soft rounded-3xl p-6 overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-peaceblue/20 text-xs uppercase tracking-wider text-peacebluedark bg-skysoft/50">
+              <th class="py-3 px-4 rounded-tl-xl">Provider</th>
+              <th class="py-3 px-4">1-on-1 Price (KZT)</th>
+              <th class="py-3 px-4">Community / Events</th>
+              <th class="py-3 px-4 rounded-tr-xl">Strategic Read</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr>
+              <td class="py-3.5 px-4 font-semibold">TALK2ME</td>
+              <td class="py-3.5 px-4">16,050 – 27,850</td>
+              <td class="py-3.5 px-4 text-muted">No (online only)</td>
+              <td class="py-3.5 px-4 text-muted">Wide specialist choice, but no physical trust-building (94.1% of our survey prefers in-person or hybrid).</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-4 font-semibold">Clinical Mind</td>
+              <td class="py-3.5 px-4">20,000 online / 25,000 in-person</td>
+              <td class="py-3.5 px-4 text-muted">No</td>
+              <td class="py-3.5 px-4 text-muted">Closest peer on price, but lacks community events and low-risk entry.</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-4 font-semibold">EASE Mental Health Center</td>
+              <td class="py-3.5 px-4">~44,000 – 52,000</td>
+              <td class="py-3.5 px-4 text-muted">No</td>
+              <td class="py-3.5 px-4 text-muted">Premium positioning; out of reach for students and early-career youth.</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-4 font-semibold">Almaty Mental Health Centre</td>
+              <td class="py-3.5 px-4">12,000 (municipal)</td>
+              <td class="py-3.5 px-4 text-muted">No</td>
+              <td class="py-3.5 px-4 text-muted">Cheapest option, but carries heavy institutional stigma.</td>
+            </tr>
+            <tr class="bg-gradient-to-r from-skysoft/80 to-blush/80 font-medium">
+              <td class="py-3.5 px-4 font-bold text-peacebluedark">PeaceLab Psychological Hub</td>
+              <td class="py-3.5 px-4 font-bold text-peacebluedark">20,000 (12,000 student intro)</td>
+              <td class="py-3.5 px-4"><span class="px-2.5 py-1 rounded-full text-xs font-bold pill-pink">Yes (5,000 KZT weekly)</span></td>
+              <td class="py-3.5 px-4 text-ink">Mid-price 1-on-1 matching Clinical Mind online, differentiated by a 5,000 KZT bilingual community entry point.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="mt-4 p-4 rounded-2xl bg-skysoft/60 border border-peaceblue/15 text-xs sm:text-sm text-muted">
+          <strong class="text-peacebluedark">Honest Positioning:</strong> We do not claim to be cheaper than TALK2ME at the 1-on-1 entry level. Instead, we hold the 20,000 KZT market anchor (discounting only 4-session bundles by 10%) and compete on a <strong>lower-risk 5,000 KZT entry point</strong> and an engaged bilingual community competitors cannot easily copy.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Why Our Business Model Will Work -->
+    <section id="business-model" class="py-12 border-t border-peacepink/20">
+      <div class="mb-7">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold pill-pink mb-2">04 &bull; Business Model &amp; Marketing Strategy</span>
+        <h2 class="font-praise text-4xl sm:text-5xl font-semibold text-peacebluedark">Why Our Business Model Works: Unit Economics &amp; Capital-Light Engine</h2>
+      </div>
+
+      <!-- 4 Pillars of Viability -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+        <div class="card-blue rounded-2xl p-5">
+          <div class="text-xs font-bold uppercase text-peaceblue mb-1">1. Zero Permanent Rent</div>
+          <p class="text-sm text-muted">Nomadic venue model: coworking/caf&eacute; halls cost 9–16k KZT for 2 hours (budget 18k w/ materials) and are confirmed <strong>only 48 hours ahead</strong> after pre-selling ~14 tickets for 12 guests.</p>
+        </div>
+        <div class="card-pink rounded-2xl p-5">
+          <div class="text-xs font-bold uppercase text-peacepinkdark mb-1">2. Zero Y1 Founder Payroll</div>
+          <p class="text-sm text-muted">6 co-founders manage ops, marketing, finance, and psychology screening for <strong>0 KZT salary</strong> in Year 1—saving 120,000+ KZT/month—and earn via 16.67% equity dividends (24–36 mo vesting, 6-mo cliff).</p>
+        </div>
+        <div class="card-blue rounded-2xl p-5">
+          <div class="text-xs font-bold uppercase text-peaceblue mb-1">3. Self-Funding Events</div>
+          <p class="text-sm text-muted">Each B2C workshop generates <strong>25,000 KZT gross margin (41.7%)</strong> on its own while acting as a paid acquisition funnel into 1-on-1 sessions and 4-session bundles.</p>
+        </div>
+        <div class="card-pink rounded-2xl p-5">
+          <div class="text-xs font-bold uppercase text-peacepinkdark mb-1">4. Feasible Part-Time Clinician Model</div>
+          <p class="text-sm text-muted">Working <strong>part-time (~20 hrs/month</strong>: ~18 sessions + 2–3 events), each psychologist earns <strong>17,000 KZT/event + 70% of session fees</strong> (&approx;<strong>247,000 KZT/mo</strong>). Compared to the <strong>350,000 KZT/mo median expected full-time salary</strong> on hh.kz (where psychologist CVs grew +23.7% YoY), this is highly competitive part-time pay, protected by non-solicitation clauses.</p>
+        </div>
+      </div>
+
+      <!-- Unit Economics Table (Table 13) -->
+      <div class="card-soft rounded-3xl p-6 mb-8 overflow-x-auto">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="font-praise text-2xl font-semibold text-peacebluedark">Table 13: Services, Pricing &amp; Unit Economics</h3>
+          <span class="text-xs text-muted">Online 1-on-1 sessions earn <strong>71% higher margin</strong> than offline (no 2,500 KZT room rent)</span>
+        </div>
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-peaceblue/20 text-xs uppercase tracking-wider text-peacebluedark bg-skysoft/50">
+              <th class="py-3 px-4 rounded-tl-xl">Service / Product</th>
+              <th class="py-3 px-4">Client Price (KZT)</th>
+              <th class="py-3 px-4">Direct Variable Costs / COGS</th>
+              <th class="py-3 px-4">PeaceLab Margin</th>
+              <th class="py-3 px-4 rounded-tr-xl">Strategic Role</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr>
+              <td class="py-3 px-4 font-semibold">B2C Event (1.5–2h, ~12 guests)</td>
+              <td class="py-3 px-4">5,000 / ticket (60,000)</td>
+              <td class="py-3 px-4 text-muted">35,000 (17k speaker + 18k room/materials)</td>
+              <td class="py-3 px-4 font-bold text-peacebluedark">25,000 (41.7%)</td>
+              <td class="py-3 px-4 text-muted">Low-stigma "third place" acquisition engine</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Student 1-on-1 Intro (1st only)</td>
+              <td class="py-3 px-4">12,000</td>
+              <td class="py-3 px-4 text-muted">8,400 (70% specialist) + 2,500 room (if offline)</td>
+              <td class="py-3 px-4 font-bold text-peacebluedark">1,100 offline / 3,600 online</td>
+              <td class="py-3 px-4 text-muted">Fix: route online-first or inside bundles</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Standard 1-on-1 (22–30 &amp; repeat)</td>
+              <td class="py-3 px-4">20,000</td>
+              <td class="py-3 px-4 text-muted">14,000 (70% specialist) + 2,500 room (if offline)</td>
+              <td class="py-3 px-4 font-bold text-peacebluedark">3,500 offline / 6,000 online</td>
+              <td class="py-3 px-4 text-muted">Core recurring revenue stream</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Student 4-Session Bundle (&minus;10%)</td>
+              <td class="py-3 px-4">64,800 (vs 72,000)</td>
+              <td class="py-3 px-4 text-muted">45,360 (70%) + up to 10,000 rooms</td>
+              <td class="py-3 px-4 font-bold text-peacebluedark">9,440 – 19,440</td>
+              <td class="py-3 px-4 text-muted">Increases student LTV up to 5.4x</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Standard 4-Session Bundle (&minus;10%)</td>
+              <td class="py-3 px-4">72,000 (vs 80,000)</td>
+              <td class="py-3 px-4 text-muted">50,400 (70%) + up to 10,000 rooms</td>
+              <td class="py-3 px-4 font-bold text-peacebluedark">11,600 – 21,600</td>
+              <td class="py-3 px-4 text-muted">Upfront prepayment &amp; cash flow</td>
+            </tr>
+            <tr class="bg-blush/40">
+              <td class="py-3 px-4 font-semibold text-peacepinkdark">B2B Corporate Workshop (IT/Startups)</td>
+              <td class="py-3 px-4 font-bold">120,000</td>
+              <td class="py-3 px-4 text-muted">55,000 (45k speaker + 10k materials; 0 rent)</td>
+              <td class="py-3 px-4 font-bold text-peacepinkdark">65,000 (54.2%)</td>
+              <td class="py-3 px-4 text-muted">Strongest margin unit (2.6x B2C event)</td>
+            </tr>
+            <tr class="bg-blush/40">
+              <td class="py-3 px-4 font-semibold text-peacepinkdark">B2B University / Student Club</td>
+              <td class="py-3 px-4 font-bold">80,000</td>
+              <td class="py-3 px-4 text-muted">35,000 (25k speaker + 10k materials; 0 rent)</td>
+              <td class="py-3 px-4 font-bold text-peacepinkdark">45,000 (56.3%)</td>
+              <td class="py-3 px-4 text-muted">Sponsor-paid free entry + lead gen</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Marketing & Funnel KPIs (Tables 10 & 11) -->
+      <div class="grid lg:grid-cols-2 gap-6">
+        <div class="card-blue rounded-3xl p-6">
+          <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-3">Marketing Channels (80,000 KZT/mo) &amp; Funnel</h3>
+          <ul class="space-y-2 text-sm text-muted">
+            <li><strong class="text-ink">Instagram / TikTok Ads (40,000 KZT/mo):</strong> ~56 paid registrations/mo at 700–800 KZT/registration.</li>
+            <li><strong class="text-ink">Content &amp; Micro-Creators (20,000 KZT/mo):</strong> Short educational reels &amp; psychologist introductions.</li>
+            <li><strong class="text-ink">Partnerships &amp; B2B Outreach (10,000 KZT/mo):</strong> Universities, coworking spaces, IT startups.</li>
+            <li><strong class="text-ink">Referral Rewards (10,000 KZT/mo):</strong> "Bring a friend" discounts + free Telegram/WhatsApp community.</li>
+          </ul>
+        </div>
+        <div class="card-pink rounded-3xl p-6">
+          <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-3">Table 11: Operational KPIs &amp; Retention Standards</h3>
+          <div class="grid grid-cols-2 gap-3 text-xs">
+            <div class="bg-white p-3 rounded-xl border border-peacepink/20">
+              <div class="text-muted">Event Attendance</div>
+              <div class="font-bold text-sm text-ink">&ge; 12 guests (never &lt; 8)</div>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-peacepink/20">
+              <div class="text-muted">Event &rarr; Client Conversion</div>
+              <div class="font-bold text-sm text-ink">12–15% within 30 days</div>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-peacepink/20">
+              <div class="text-muted">Repeat Attendance</div>
+              <div class="font-bold text-sm text-ink">&ge; 35% (4-week circles)</div>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-peacepink/20">
+              <div class="text-muted">Client Satisfaction</div>
+              <div class="font-bold text-sm text-ink">&ge; 4.5 / 5.0 (min 4.0)</div>
+            </div>
+          </div>
+          <p class="text-xs text-muted mt-3">
+            Benchmark: Swift &amp; Greenberg (2012) meta-analysis found 19.7% average adult psychotherapy dropout; our community circles target beating that benchmark.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Financial Plan, Cash Flow & 3 Scenarios -->
+    <section id="financials" class="py-12 border-t border-peacepink/20">
+      <div class="mb-7">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold pill-pink mb-2">05 &bull; Financial Plan &amp; Cash Flow Analysis</span>
+        <h2 class="font-praise text-4xl sm:text-5xl font-semibold text-peacebluedark">Seed Capital, 3-Year Scenarios &amp; Break-Even Calculation</h2>
+        <p class="text-sm text-muted mt-1 max-w-3xl">
+          First we present our <strong>Conservative (Pessimistic) Base Model</strong> from the Business Plan, followed by our <strong>two Optimistic Growth Scenarios</strong> (higher 1-on-1 utilization and corporate/university B2B expansion).
+        </p>
+      </div>
+
+      <!-- Seed Capital & Fixed OpEx -->
+      <div class="grid lg:grid-cols-12 gap-6 mb-8">
+        <div class="lg:col-span-7 card-soft rounded-3xl p-6 overflow-x-auto">
+          <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-3">Table 12: Initial Seed Capital Allocation (450,000–500,000 KZT)</h3>
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-peaceblue/20 text-xs uppercase text-peacebluedark bg-skysoft/50">
+                <th class="py-2.5 px-3">Expense Category</th>
+                <th class="py-2.5 px-3">Amount (KZT)</th>
+                <th class="py-2.5 px-3">Share</th>
+                <th class="py-2.5 px-3">Purpose</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr><td class="py-2.5 px-3 font-medium">Portable Presentation &amp; Audio</td><td class="py-2.5 px-3 font-semibold">180,000</td><td class="py-2.5 px-3">36–40%</td><td class="py-2.5 px-3 text-muted">Projector, screen, microphone</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Initial Digital Marketing &amp; Brand</td><td class="py-2.5 px-3 font-semibold">120,000</td><td class="py-2.5 px-3">24–27%</td><td class="py-2.5 px-3 text-muted">Launch IG/TikTok ads &amp; templates</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">LLP (TOO) Registration &amp; Legal</td><td class="py-2.5 px-3 font-semibold">40,000</td><td class="py-2.5 px-3">8–9%</td><td class="py-2.5 px-3 text-muted">State registration &amp; consent contracts</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Reusable Event Kit &amp; Props</td><td class="py-2.5 px-3 font-semibold">30,000</td><td class="py-2.5 px-3">6–7%</td><td class="py-2.5 px-3 text-muted">Flipchart, markers, badge holders</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Working Capital &amp; Deposit Buffer</td><td class="py-2.5 px-3 font-semibold">80,000–130,000</td><td class="py-2.5 px-3">18–26%</td><td class="py-2.5 px-3 text-muted">Upfront hourly deposits &amp; domain</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="lg:col-span-5 card-blue rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-3">Fixed OpEx &amp; Tax Structure</h3>
+            <ul class="space-y-2.5 text-sm text-muted">
+              <li><strong class="text-ink">Year 1 OpEx (130,000 KZT/mo = 1.56M/yr):</strong> 80k ads + 25k booking/telehealth/KaspiPay (0.95% QR + 1,950/mo) + 25k accounting &amp; legal.</li>
+              <li><strong class="text-ink">Year 2 OpEx (220,000 KZT/mo = 2.64M/yr):</strong> Expanded ads + part-time admin / founder payroll transition.</li>
+              <li><strong class="text-ink">Year 3 OpEx (300,000 KZT/mo = 3.60M/yr):</strong> Scaled operations and marketing.</li>
+              <li><strong class="text-ink">Tax Regime:</strong> Kazakhstan Simplified LLP (TOO) 4% turnover tax (activity codes 96090 &amp; 85599).</li>
+            </ul>
+          </div>
+          <div class="mt-4 p-3 rounded-2xl bg-white border border-peaceblue/20 text-xs text-peacebluedark font-semibold">
+            Seed Payback: 2–3 months of full operation &bull; 0 bank loans &bull; 0 leasing.
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 3-Scenario Switcher (Pessimistic FIRST, then 2 Optimistic) -->
+      <div class="card-soft rounded-3xl p-6 sm:p-8 mb-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <h3 class="font-praise text-3xl font-semibold text-peacebluedark">Three-Year Profit &amp; Loss and Net Cash Flow</h3>
+            <p class="text-xs text-muted mt-0.5">60% of 1-on-1 sessions modeled offline at 2,500 KZT/hr; Year 1 Net Cash Flow deducts 450k–500k seed capex.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-scenario="s1" class="scenario-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-peaceblue text-white transition-all">
+              1. Pessimistic (Base)
+            </button>
+            <button type="button" data-scenario="s2" class="scenario-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-skysoft text-peacebluedark hover:bg-peaceblue/15 transition-all">
+              2. Optimistic: Base Growth
+            </button>
+            <button type="button" data-scenario="s3" class="scenario-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-skysoft text-peacebluedark hover:bg-peaceblue/15 transition-all">
+              3. Optimistic: B2C + B2B
+            </button>
+            <button type="button" data-scenario="compare" class="scenario-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-blush text-peacepinkdark hover:bg-peacepink hover:text-white transition-all">
+              Compare All 3
+            </button>
+          </div>
+        </div>
+
+        <div id="scenarioBadge" class="mb-4 p-4 rounded-2xl bg-skysoft/70 border border-peaceblue/20 text-sm text-ink"></div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-7 overflow-x-auto" id="scenarioTableContainer"></div>
+          <div class="lg:col-span-5">
+            <div class="relative h-80 w-full">
+              <canvas id="financialChart"></canvas>
+            </div>
+            <div id="dividendBox" class="mt-4 p-4 rounded-2xl bg-blush/70 border border-peacepink/25 text-xs text-muted"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Break-Even Calculation & Interactive Simulator -->
+      <div class="card-soft rounded-3xl p-6 sm:p-8">
+        <div class="grid lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-6">
+            <span class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold pill-pink mb-2">Mandatory Break-Even Proof</span>
+            <h3 class="font-praise text-3xl font-semibold text-peacebluedark mb-3">Break-Even Analysis &amp; Attendance Sensitivity</h3>
+            <div class="p-4 rounded-2xl bg-skysoft/70 border border-peaceblue/20 font-mono text-xs sm:text-sm text-peacebluedark mb-4">
+              BreakEvenVolume = MonthlyFixedCosts (130,000 KZT) / ContributionMarginPerUnit
+            </div>
+            <ul class="space-y-3 text-sm text-muted">
+              <li>
+                <strong class="text-ink">1. Events-Only Break-Even:</strong> At 25,000 KZT net contribution per workshop (12 guests &times; 5,000 &minus; 35,000 COGS):<br />
+                <code class="bg-blush px-2 py-0.5 rounded text-peacepinkdark font-semibold">130,000 / 25,000 = 5.2 &rarr; 6 workshops/month</code>
+              </li>
+              <li>
+                <strong class="text-ink">2. Combined Model Break-Even:</strong> Hosting <strong>4 workshops/month</strong> contributes <strong class="text-ink">100,000 KZT</strong>. The remaining 30,000 KZT is covered by <strong>8 standard 1-on-1 consultations/month</strong> (60% offline / 40% online):<br />
+                <code class="bg-skysoft px-2 py-0.5 rounded text-peacebluedark font-semibold">(5 offline &times; 3,500) + (3 online &times; 6,000) = 17,500 + 18,000 = 35,500 KZT/mo</code><br />
+                Total = <strong>135,500 KZT/month</strong> (&gt; 130,000 KZT fixed costs).
+              </li>
+              <li>
+                <strong class="text-ink">3. Attendance Sensitivity:</strong> At planned volumes, the business breaks even at <strong>~7 attendees per event</strong>. If average attendance drops from 12 to 8, Year 1 net profit drops from ~2.3M KZT to ~0.5M KZT.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Interactive Break-Even Simulator -->
+          <div class="lg:col-span-6 card-blue rounded-2xl p-5 sm:p-6">
+            <div class="flex items-center justify-between mb-4">
+              <h4 class="font-praise text-2xl font-semibold text-peacebluedark">Interactive Monthly Break-Even Simulator</h4>
+              <button id="resetSimBtn" type="button" class="text-xs font-semibold text-peaceblue underline hover:text-peacebluedark">Reset to Base</button>
+            </div>
+            <div class="space-y-4 text-xs sm:text-sm">
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span>Monthly B2C Workshops</span>
+                  <span id="simEventsVal" class="text-peacebluedark">8 events</span>
+                </div>
+                <input id="simEvents" type="range" min="0" max="16" value="8" class="w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span>Avg. Attendees per Workshop (5,000 KZT/ticket)</span>
+                  <span id="simAttendeesVal" class="text-peacebluedark">12 guests</span>
+                </div>
+                <input id="simAttendees" type="range" min="5" max="20" value="12" class="w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span>Standard 1-on-1 Offline Sessions (3,500 margin)</span>
+                  <span id="simOfflineVal" class="text-peacebluedark">32 sessions</span>
+                </div>
+                <input id="simOffline" type="range" min="0" max="100" value="32" class="w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span>Standard 1-on-1 Online Sessions (6,000 margin)</span>
+                  <span id="simOnlineVal" class="text-peacebluedark">22 sessions</span>
+                </div>
+                <input id="simOnline" type="range" min="0" max="100" value="22" class="w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between font-semibold mb-1">
+                  <span>B2B Corporate Workshops (65,000 margin)</span>
+                  <span id="simB2BVal" class="text-peacebluedark">0 workshops</span>
+                </div>
+                <input id="simB2B" type="range" min="0" max="5" value="0" class="w-full" />
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-peaceblue/20 grid grid-cols-3 gap-3 text-center">
+              <div class="bg-white rounded-xl p-2.5">
+                <div class="text-[11px] text-muted">Monthly Contribution</div>
+                <div id="simContribOut" class="font-bold text-sm sm:text-base text-peacebluedark">0 KZT</div>
+              </div>
+              <div class="bg-white rounded-xl p-2.5">
+                <div class="text-[11px] text-muted">Pre-Tax Profit (vs 130k)</div>
+                <div id="simProfitOut" class="font-bold text-sm sm:text-base text-ink">0 KZT</div>
+              </div>
+              <div class="bg-white rounded-xl p-2.5">
+                <div class="text-[11px] text-muted">Status</div>
+                <div id="simStatusOut" class="font-bold text-xs sm:text-sm">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Implementation Plan, Risks & Co-Founders -->
+    <section id="roadmap" class="py-12 border-t border-peacepink/20">
+      <div class="mb-7">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold pill-pink mb-2">06 &bull; Implementation, Risk &amp; Team</span>
+        <h2 class="font-praise text-4xl sm:text-5xl font-semibold text-peacebluedark">Stage-Gate Roadmap, Risk Matrix &amp; Six Co-Founders</h2>
+      </div>
+
+      <!-- Stage-Gate Triggers -->
+      <div class="card-blue rounded-3xl p-6 mb-8">
+        <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-3">Strategic Expansion &amp; Stage-Gate Triggers (Table 7)</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+          <div class="bg-white p-4 rounded-2xl border border-peaceblue/15">
+            <div class="text-xs font-bold text-peaceblue uppercase">Months 1–3 (Pilot)</div>
+            <p class="text-xs text-muted mt-1">12 pilot B2C events in Almaty; validate 700–800 KZT reg cost &amp; 12–15% conversion.</p>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-peaceblue/15">
+            <div class="text-xs font-bold text-peaceblue uppercase">Month 4+ (B2B Layer)</div>
+            <p class="text-xs text-muted mt-1">Add 1 corporate + 1 university workshop/month (+0.9M KZT Y1 net profit upside).</p>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-peaceblue/15">
+            <div class="text-xs font-bold text-peaceblue uppercase">Year 2 (Permanent Hub?)</div>
+            <p class="text-xs text-muted mt-1">Only if triggers met: &ge;12 avg attendees for 3 mos, 12–15% conversion, &ge;2 repeat B2B clients, rent reserve.</p>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-peaceblue/15">
+            <div class="text-xs font-bold text-peaceblue uppercase">Year 3 (Replication)</div>
+            <p class="text-xs text-muted mt-1">Expand to Astana &amp; Shymkent only after proven Almaty unit economics.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Risk Matrix (Table 15) -->
+      <div class="card-soft rounded-3xl p-6 mb-8 overflow-x-auto">
+        <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-4">Table 15: Risk &amp; Contingency Matrix</h3>
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-peaceblue/20 text-xs uppercase text-peacebluedark bg-skysoft/50">
+              <th class="py-3 px-4">Risk / Emergency</th>
+              <th class="py-3 px-4">Mitigation &amp; Action Plan</th>
+              <th class="py-3 px-4">Responsible Lead</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr>
+              <td class="py-3 px-4 font-semibold">Low Event Attendance</td>
+              <td class="py-3 px-4 text-muted">Require advance KaspiPay tickets; if &lt;6–7 sign-ups 48h prior, merge/reschedule so PeaceLab pays 0 KZT room/speaker fee.</td>
+              <td class="py-3 px-4 text-muted">Operations &amp; Admin Lead</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Loss of Partner Venues</td>
+              <td class="py-3 px-4 text-muted">Backup list of hourly coworking/caf&eacute; rooms (9–16k/event); at 12 tickets (60k rev vs 35k COGS), paid rooms still earn 25,000 KZT.</td>
+              <td class="py-3 px-4 text-muted">Event Development &amp; Logistics (2 founders)</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Psychologist Turnover / Illness</td>
+              <td class="py-3 px-4 text-muted">Pre-screened backup roster of 2–3 bilingual contractual psychologists + non-solicitation agreements.</td>
+              <td class="py-3 px-4 text-muted">Alima Zharlykassyn &amp; HR Lead</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Last-Minute Cancellations / Clinical Crisis</td>
+              <td class="py-3 px-4 text-muted">24-hour rescheduling policy (protects 2,500 KZT/hr room cost) + written medical referral protocol for acute psychiatric cases.</td>
+              <td class="py-3 px-4 text-muted">Ops Lead + Clinical Specialist</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-semibold">Co-Founder Unavailability</td>
+              <td class="py-3 px-4 text-muted">Shared cloud drive with logins/contracts, dual-signature &gt;50k KZT, cross-trained backups, &amp; 24–36 mo vesting/buy-back.</td>
+              <td class="py-3 px-4 text-muted">All 6 Co-Founders</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 6 Co-Founders -->
+      <div class="card-pink rounded-3xl p-6">
+        <h3 class="font-praise text-2xl font-semibold text-peacebluedark mb-3">Founding Team (Equal 16.67% Equity &bull; SDU University)</h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-center text-xs">
+          <div class="bg-white p-3.5 rounded-2xl border border-peacepink/25">
+            <div class="font-bold text-ink">Zhanar Muratova</div>
+            <div class="text-muted mt-0.5">Idea Author &amp; Financial Strategist</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-peacepink/25">
+            <div class="font-bold text-ink">Alima Zharlykassyn</div>
+            <div class="text-muted mt-0.5">Psychology Major &amp; Screening</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-peacepink/25">
+            <div class="font-bold text-ink">Akslu Myrzagali</div>
+            <div class="text-muted mt-0.5">Admin Co-Founder &amp; Communications</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-peacepink/25">
+            <div class="font-bold text-ink">Elmira Zhalgaskali</div>
+            <div class="text-muted mt-0.5">SMM &amp; Content Lead</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-peacepink/25">
+            <div class="font-bold text-ink">Arkhat Kursakpaev</div>
+            <div class="text-muted mt-0.5">Tech Lead</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-peacepink/25">
+            <div class="font-bold text-ink">Sabyrzhan Mamyrzhan</div>
+            <div class="text-muted mt-0.5">Risk Manager</div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-5 border-t border-peacepink/25 grid md:grid-cols-3 gap-4 text-xs sm:text-sm">
+          <div class="bg-white rounded-2xl p-4 border border-peacepink/20">
+            <div class="text-xs font-bold uppercase tracking-wider text-peaceblue mb-1">1. Equal TOO / LLP Charter Split</div>
+            <p class="text-muted leading-relaxed">Registered as a Kazakhstan <strong>TOO (LLP)</strong>. Each of the 6 co-founders contributes 75,000–85,000 KZT equally for an initial <strong>16.67%</strong> charter stake and equal 16.67% net dividend rights while active.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-4 border border-peacepink/20">
+            <div class="text-xs font-bold uppercase tracking-wider text-peacepinkdark mb-1">2. 24–36 Mo Vesting &amp; 6-Mo Cliff</div>
+            <p class="text-muted leading-relaxed">Because founders take <strong>0 KZT salary in Year 1</strong>, all six sign an internal corporate vesting and buy-back agreement: a departing or inactive founder must sell unearned shares back to active founders at <strong>nominal value</strong>, preventing passive 16.67% free-riding.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-4 border border-peacepink/20">
+            <div class="text-xs font-bold uppercase tracking-wider text-peaceblue mb-1">3. Anti-Deadlock &amp; Spend Controls</div>
+            <p class="text-muted leading-relaxed">To prevent 3–3 deadlocks across six equal owners, operations use a designated decision-maker with a written tie-break rule, dual-signature approval (including finance) above <strong>50,000 KZT</strong>, and role-based salaries starting in Year 2.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // --- SURVEY CHARTS (N = 85) ---
+    let surveyChartInstance = null;
+    const surveyData = {
+      format: {
+        type: 'bar',
+        data: {
+          labels: ['In-Person Only', 'Hybrid (In-Person + Online)', 'Online Only', 'Interested in Events (Yes)', 'Depends on Topic', 'Not Interested'],
+          datasets: [{
+            label: '% of Respondents (N = 85)',
+            data: [49.4, 44.7, 5.9, 30.6, 50.6, 18.8],
+            backgroundColor: ['#4A77C5', '#7BA1DE', '#CBD5E1', '#EC8FB9', '#F4B8D4', '#E2E8F0'],
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true, max: 65, ticks: { callback: (v) => v + '%' } } }
+        },
+        insights: [
+          { title: '94.1% Want In-Person or Hybrid', text: '49.4% prefer in-person only and 44.7% prefer hybrid—confirming why online-only TALK2ME leaves a major physical gap.' },
+          { title: '81.2% Open to Community Events', text: '30.6% are definitively interested and 50.6% depend on the topic, validating weekly themed circles.' },
+          { title: 'Demographics (N = 85)', text: '92.9% aged 18–21, 7.1% aged 22–25; 68.2% full-time students, 24.7% studying & working, 7.1% employed.' }
+        ]
+      },
+      wtp: {
+        type: 'bar',
+        data: {
+          labels: ['Full-Time Students', 'Studying & Working', 'Full-Time Employed'],
+          datasets: [
+            { label: 'Free Only', data: [41.4, 28.6, 16.7], backgroundColor: '#CBD5E1', borderRadius: 6 },
+            { label: '3,000–5,000 KZT', data: [41.4, 57.1, 33.3], backgroundColor: '#4A77C5', borderRadius: 6 },
+            { label: '5,000–8,000 KZT', data: [10.3, 4.8, 50.0], backgroundColor: '#EC8FB9', borderRadius: 6 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { y: { beginAtZero: true, max: 70, ticks: { callback: (v) => v + '%' } } }
+        },
+        insights: [
+          { title: '5,000 KZT Event Sweet Spot', text: '44.7% overall (and 57.1% of working students) accept 3,000–5,000 KZT; 50.0% of employed youth accept 5,000–8,000 KZT.' },
+          { title: '1-on-1 Pricing Validation', text: '63.5% accept up to 12,000 KZT (supporting our Student Intro rate), while 28.2% accept 15,000–20,000 KZT.' },
+          { title: 'Handling the 36.5% Free Segment', text: 'University-sponsored B2B workshops (80,000 KZT) let students attend for free while PeaceLab earns 56.3% margin.' }
+        ]
+      },
+      barriers: {
+        type: 'bar',
+        data: {
+          labels: ['Nothing stops me', 'Unsure how to choose specialist', 'High cost of sessions', 'Hard to find preferred language', 'Uncomfortable setting', 'Hard to arrange time', 'Fear of judgment / lack of trust'],
+          datasets: [{
+            label: 'Multi-select mentions (N = 85)',
+            data: [36, 29, 28, 9, 8, 8, 8],
+            backgroundColor: ['#CBD5E1', '#4A77C5', '#EC8FB9', '#7BA1DE', '#F4A5C8', '#94A3B8', '#D46A9C'],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { x: { beginAtZero: true, max: 40 } }
+        },
+        insights: [
+          { title: '47.1% Considered Therapy Without Booking', text: '40 of 85 respondents thought about seeing a psychologist but never booked; only 3.5% have consulted one.' },
+          { title: 'Top 2 Actionable Barriers', text: 'Not knowing how to choose a qualified specialist (29) and high cost (28)—both directly solved by our 5,000 KZT workshops.' },
+          { title: 'Language & Stigma', text: 'Bilingual Kazakh/Russian delivery and casual lounge venues address language (9), discomfort (8), and fear of judgment (8).' }
+        ]
+      }
+    };
+
+    function renderSurveyTab(key) {
+      const cfg = surveyData[key];
+      const ctx = document.getElementById('surveyChart').getContext('2d');
+      if (surveyChartInstance) surveyChartInstance.destroy();
+      surveyChartInstance = new Chart(ctx, { type: cfg.type, data: cfg.data, options: cfg.options });
+
+      const insightsEl = document.getElementById('surveyInsights');
+      insightsEl.innerHTML = cfg.insights.map((item, idx) => `
+        <div class="p-4 rounded-2xl ${idx % 2 === 0 ? 'bg-skysoft/70 border border-peaceblue/15' : 'bg-blush/70 border border-peacepink/25'}">
+          <div class="font-bold text-ink text-sm">${item.title}</div>
+          <p class="text-xs text-muted mt-1 leading-relaxed">${item.text}</p>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.survey-tab-btn').forEach((btn) => {
+        const active = btn.dataset.surveyTab === key;
+        btn.className = `survey-tab-btn px-3.5 py-2 rounded-full text-xs font-semibold transition-all ${active ? 'bg-peaceblue text-white' : 'bg-skysoft text-peacebluedark hover:bg-peaceblue/15'}`;
+      });
+    }
+
+    document.querySelectorAll('.survey-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => renderSurveyTab(btn.dataset.surveyTab));
+    });
+    renderSurveyTab('format');
+
+    // --- 3 FINANCIAL SCENARIOS (Pessimistic FIRST, then 2 Optimistic) ---
+    const scenarios = {
+      s1: {
+        name: 'Scenario 1: Pessimistic (Conservative B2C Minimum — Business Plan Base)',
+        badge: 'Models only weekly B2C workshops (8 → 10 → 12/mo, 12 guests) and single 1-on-1 sessions (54 → 86 → 120/mo). Excludes 10%-off bundles and B2B workshops to establish a strict downside floor.',
+        dividend: 'Founder Dividend (1 of 6 at 16.67%): Year 1 after 500k payback = 305,463 KZT/yr (~25,455/mo) | Year 2 = 523,683 KZT/yr | Year 3 = 680,640 KZT/yr.',
+        rows: [
+          ['B2C Event Revenue (5k × 12 guests)', '5,760,000', '7,200,000', '8,640,000'],
+          ['1-on-1 Consultation Revenue', '10,368,000', '17,760,000', '25,344,000'],
+          ['Total Revenue', '16,128,000', '24,960,000', '33,984,000', true],
+          ['Direct Variable Costs (COGS)', '11,590,100', '18,179,500', '24,940,800'],
+          ['Gross Profit (Margin %)', '4,537,900 (28.1%)', '6,780,500 (27.2%)', '9,043,200 (26.6%)'],
+          ['Fixed OpEx (130k → 220k → 300k/mo)', '1,560,000', '2,640,000', '3,600,000'],
+          ['Simplified LLP Tax (4%)', '645,120', '998,400', '1,359,360'],
+          ['Net Profit (Net Margin %)', '2,332,780 (14.5%)', '3,142,100 (12.6%)', '4,083,840 (12.0%)', true],
+          ['Net Cash Flow (after −450k–500k capex Y1)', '1,832,780–1,882,780', '3,142,100', '4,083,840', true],
+          ['Dividend per Co-Founder (16.67%, after 500k capex)', '305,463 (~25.5k/mo)', '523,683 (~43.6k/mo)', '680,640 (~56.7k/mo)', true]
+        ],
+        chartRev: [16.128, 24.960, 33.984],
+        chartNet: [2.333, 3.142, 4.084],
+        chartCF: [1.858, 3.142, 4.084]
+      },
+      s2: {
+        name: 'Scenario 2: Optimistic 1 — Base Growth (Higher 1-on-1 Utilization & Bundles)',
+        badge: 'Same B2C events (8 → 10 → 12/mo), but stronger conversion and 4-session bundles lift 1-on-1 volume to 75/mo in Y1 (25/psychologist), 120/mo in Y2, and 165/mo in Y3. 3-Year Revenue: 95.04M KZT.',
+        dividend: 'Founder Dividend (1 of 6 at 16.67%): Year 1 after 500k payback = 473,967 KZT/yr (~39,497/mo) | Year 2 = 712,800 KZT/yr | Year 3 = 934,600 KZT/yr.',
+        rows: [
+          ['B2C Event Revenue (96 → 120 → 144/yr)', '5,760,000', '7,200,000', '8,640,000'],
+          ['1-on-1 Consultations (900 → 1,440 → 1,980/yr)', '14,640,000', '24,480,000', '34,320,000'],
+          ['Total Revenue', '20,400,000', '31,680,000', '42,960,000', true],
+          ['Direct Variable Costs (COGS)', '14,958,000', '23,496,000', '32,034,000'],
+          ['Gross Profit (Margin %)', '5,442,000 (26.7%)', '8,184,000 (25.8%)', '10,926,000 (25.4%)'],
+          ['Fixed OpEx (130k → 220k → 300k/mo)', '1,560,000', '2,640,000', '3,600,000'],
+          ['Simplified LLP Tax (4%)', '816,000', '1,267,200', '1,718,400'],
+          ['Net Profit (Net Margin %)', '3,343,800 (16.4%)', '4,276,800 (13.5%)', '5,607,600 (13.1%)', true],
+          ['Net Cash Flow (after −500k capex Y1)', '2,843,800', '4,276,800', '5,607,600', true],
+          ['Dividend per Co-Founder (16.67%, after 500k capex)', '473,967 (~39.5k/mo)', '712,800 (~59.4k/mo)', '934,600 (~77.9k/mo)', true]
+        ],
+        chartRev: [20.400, 31.680, 42.960],
+        chartNet: [3.344, 4.277, 5.608],
+        chartCF: [2.844, 4.277, 5.608]
+      },
+      s3: {
+        name: 'Scenario 3: Optimistic 2 — B2C + Corporate & University B2B Workshops',
+        badge: 'Adds on-site B2B workshops (0 KZT rent) to Base B2C: 18 B2B in Y1 (12 IT/startups @ 120k + 6 universities @ 80k), 30 in Y2 (20+10), 42 in Y3 (30+12). Highest 3-year Net Profit: 14.46M KZT.',
+        dividend: 'Founder Dividend (1 of 6 at 16.67%): Year 1 after 500k payback = 467,663 KZT/yr (~38,972/mo) | Year 2 = 794,017 KZT/yr | Year 3 = 1,065,240 KZT/yr.',
+        rows: [
+          ['B2C Events + 1-on-1 Base Revenue', '16,128,000', '24,960,000', '33,984,000'],
+          ['B2B Workshops (120k corp / 80k uni)', '1,920,000', '3,200,000', '4,560,000'],
+          ['Total Revenue', '18,048,000', '28,160,000', '38,544,000', true],
+          ['Direct Variable Costs (COGS)', '12,460,100', '19,629,500', '27,010,800'],
+          ['Gross Profit (Margin %)', '5,587,900 (31.0%)', '8,530,500 (30.3%)', '11,533,200 (29.9%)'],
+          ['Fixed OpEx (130k → 220k → 300k/mo)', '1,560,000', '2,640,000', '3,600,000'],
+          ['Simplified LLP Tax (4%)', '721,920', '1,126,400', '1,541,760'],
+          ['Net Profit (Net Margin %)', '3,305,980 (18.3%)', '4,764,100 (16.9%)', '6,391,440 (16.6%)', true],
+          ['Net Cash Flow (after −500k capex Y1)', '2,805,980', '4,764,100', '6,391,440', true],
+          ['Dividend per Co-Founder (16.67%, after 500k capex)', '467,663 (~39.0k/mo)', '794,017 (~66.2k/mo)', '1,065,240 (~88.8k/mo)', true]
+        ],
+        chartRev: [18.048, 28.160, 38.544],
+        chartNet: [3.306, 4.764, 6.391],
+        chartCF: [2.806, 4.764, 6.391]
+      }
+    };
+
+    let finChartInstance = null;
+
+    function renderScenario(key) {
+      const tableEl = document.getElementById('scenarioTableContainer');
+      const badgeEl = document.getElementById('scenarioBadge');
+      const divEl = document.getElementById('dividendBox');
+      const ctx = document.getElementById('financialChart').getContext('2d');
+      if (finChartInstance) finChartInstance.destroy();
+
+      if (key === 'compare') {
+        badgeEl.innerHTML = '<strong>Side-by-Side 3-Scenario Comparison:</strong> Scenario 1 (Pessimistic floor) vs. Scenario 2 (Optimistic Base Growth) vs. Scenario 3 (Optimistic B2B).';
+        tableEl.innerHTML = `
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-peaceblue/20 text-xs uppercase text-peacebluedark bg-skysoft/50">
+                <th class="py-2.5 px-3">Metric (KZT)</th>
+                <th class="py-2.5 px-3">S1: Pessimistic</th>
+                <th class="py-2.5 px-3">S2: Base Growth</th>
+                <th class="py-2.5 px-3">S3: Optimistic B2B</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr><td class="py-2.5 px-3 font-medium">Y1 Volume</td><td class="py-2.5 px-3">96 ev / 648 sess</td><td class="py-2.5 px-3">96 ev / 900 sess</td><td class="py-2.5 px-3">96 ev / 648 sess / 18 B2B</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Y1 Revenue</td><td class="py-2.5 px-3 font-semibold">16,128,000</td><td class="py-2.5 px-3 font-semibold">20,400,000</td><td class="py-2.5 px-3 font-semibold">18,048,000</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Y1 Gross Margin</td><td class="py-2.5 px-3">28.1%</td><td class="py-2.5 px-3">26.7%</td><td class="py-2.5 px-3 font-bold text-peacepinkdark">31.0%</td></tr>
+              <tr class="bg-skysoft/40"><td class="py-2.5 px-3 font-bold">Y1 Net Profit</td><td class="py-2.5 px-3 font-bold">2,332,780 (14.5%)</td><td class="py-2.5 px-3 font-bold">3,343,800 (16.4%)</td><td class="py-2.5 px-3 font-bold">3,305,980 (18.3%)</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Y2 Net Profit</td><td class="py-2.5 px-3">3,142,100 (12.6%)</td><td class="py-2.5 px-3">4,276,800 (13.5%)</td><td class="py-2.5 px-3">4,764,100 (16.9%)</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Y3 Net Profit</td><td class="py-2.5 px-3">4,083,840 (12.0%)</td><td class="py-2.5 px-3">5,607,600 (13.1%)</td><td class="py-2.5 px-3">6,391,440 (16.6%)</td></tr>
+              <tr class="bg-blush/50"><td class="py-2.5 px-3 font-bold">3-Yr Total Revenue</td><td class="py-2.5 px-3 font-bold">75,072,000</td><td class="py-2.5 px-3 font-bold">95,040,000</td><td class="py-2.5 px-3 font-bold">84,752,000</td></tr>
+              <tr class="bg-blush/50"><td class="py-2.5 px-3 font-bold text-peacepinkdark">3-Yr Total Net Profit</td><td class="py-2.5 px-3 font-bold">9,558,720</td><td class="py-2.5 px-3 font-bold">13,228,200</td><td class="py-2.5 px-3 font-bold text-peacepinkdark">14,461,520</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Y1 Dividend / Founder (after 500k)</td><td class="py-2.5 px-3">305,463</td><td class="py-2.5 px-3">473,967</td><td class="py-2.5 px-3">467,663</td></tr>
+              <tr><td class="py-2.5 px-3 font-medium">Y3 Dividend / Founder (16.67%)</td><td class="py-2.5 px-3">680,640</td><td class="py-2.5 px-3">934,600</td><td class="py-2.5 px-3 font-bold text-peacepinkdark">1,065,240</td></tr>
+            </tbody>
+          </table>`;
+        divEl.innerHTML = '<strong>Key Takeaway:</strong> One 2-hour corporate B2B workshop (65,000 KZT margin) equals 18–59 offline 1-on-1 sessions, making Scenario 3 the highest-margin 3-year path (14.46M KZT net profit).';
+        finChartInstance = new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['Year 1 Net Profit', 'Year 2 Net Profit', 'Year 3 Net Profit'],
+            datasets: [
+              { label: 'S1: Pessimistic (M KZT)', data: [2.333, 3.142, 4.084], backgroundColor: '#94A3B8', borderRadius: 6 },
+              { label: 'S2: Base Growth (M KZT)', data: [3.344, 4.277, 5.608], backgroundColor: '#4A77C5', borderRadius: 6 },
+              { label: 'S3: Optimistic B2B (M KZT)', data: [3.306, 4.764, 6.391], backgroundColor: '#EC8FB9', borderRadius: 6 }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: { y: { beginAtZero: true, ticks: { callback: (v) => v + 'M' } } }
+          }
+        });
+      } else {
+        const s = scenarios[key];
+        badgeEl.innerHTML = `<strong>${s.name}:</strong> ${s.badge}`;
+        tableEl.innerHTML = `
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-peaceblue/20 text-xs uppercase text-peacebluedark bg-skysoft/50">
+                <th class="py-2.5 px-3">Line Item (KZT)</th>
+                <th class="py-2.5 px-3">Year 1</th>
+                <th class="py-2.5 px-3">Year 2</th>
+                <th class="py-2.5 px-3">Year 3</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              ${s.rows.map((r) => `
+                <tr class="${r[4] ? 'bg-skysoft/50 font-bold text-ink' : ''}">
+                  <td class="py-2.5 px-3">${r[0]}</td>
+                  <td class="py-2.5 px-3">${r[1]}</td>
+                  <td class="py-2.5 px-3">${r[2]}</td>
+                  <td class="py-2.5 px-3">${r[3]}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>`;
+        divEl.innerHTML = s.dividend;
+        finChartInstance = new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['Year 1', 'Year 2', 'Year 3'],
+            datasets: [
+              { label: 'Revenue (M KZT)', data: s.chartRev, backgroundColor: '#4A77C5', borderRadius: 6 },
+              { label: 'Net Profit (M KZT)', data: s.chartNet, backgroundColor: '#EC8FB9', borderRadius: 6 },
+              { label: 'Net Cash Flow (M KZT)', data: s.chartCF, backgroundColor: '#7BC496', borderRadius: 6 }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: { y: { beginAtZero: true, ticks: { callback: (v) => v + 'M' } } }
+          }
+        });
+      }
+
+      document.querySelectorAll('.scenario-btn').forEach((btn) => {
+        const active = btn.dataset.scenario === key;
+        if (btn.dataset.scenario === 'compare') {
+          btn.className = `scenario-btn px-3.5 py-2 rounded-full text-xs font-semibold transition-all ${active ? 'bg-peacepink text-white' : 'bg-blush text-peacepinkdark hover:bg-peacepink hover:text-white'}`;
+        } else {
+          btn.className = `scenario-btn px-3.5 py-2 rounded-full text-xs font-semibold transition-all ${active ? 'bg-peaceblue text-white' : 'bg-skysoft text-peacebluedark hover:bg-peaceblue/15'}`;
+        }
+      });
+    }
+
+    document.querySelectorAll('.scenario-btn').forEach((btn) => {
+      btn.addEventListener('click', () => renderScenario(btn.dataset.scenario));
+    });
+    renderScenario('s1'); // Pessimistic FIRST by default
+
+    // --- INTERACTIVE BREAK-EVEN SIMULATOR ---
+    const simEvents = document.getElementById('simEvents');
+    const simAttendees = document.getElementById('simAttendees');
+    const simOffline = document.getElementById('simOffline');
+    const simOnline = document.getElementById('simOnline');
+    const simB2B = document.getElementById('simB2B');
+
+    function updateSimulator() {
+      const ev = Number(simEvents.value);
+      const att = Number(simAttendees.value);
+      const off = Number(simOffline.value);
+      const onl = Number(simOnline.value);
+      const b2b = Number(simB2B.value);
+
+      document.getElementById('simEventsVal').textContent = `${ev} events`;
+      document.getElementById('simAttendeesVal').textContent = `${att} guests`;
+      document.getElementById('simOfflineVal').textContent = `${off} sessions`;
+      document.getElementById('simOnlineVal').textContent = `${onl} sessions`;
+      document.getElementById('simB2BVal').textContent = `${b2b} workshops`;
+
+      const eventContrib = ev * ((att * 5000) - 35000);
+      const sessionContrib = (off * 3500) + (onl * 6000);
+      const b2bContrib = b2b * 65000;
+      const totalContrib = eventContrib + sessionContrib + b2bContrib;
+      const netBeforeTax = totalContrib - 130000;
+
+      document.getElementById('simContribOut').textContent = totalContrib.toLocaleString('en-US') + ' KZT';
+      const profitEl = document.getElementById('simProfitOut');
+      profitEl.textContent = (netBeforeTax >= 0 ? '+' : '') + netBeforeTax.toLocaleString('en-US') + ' KZT';
+      profitEl.className = `font-bold text-sm sm:text-base ${netBeforeTax >= 0 ? 'text-emerald-700' : 'text-rose-600'}`;
+
+      const statusEl = document.getElementById('simStatusOut');
+      if (netBeforeTax > 15000) {
+        statusEl.textContent = 'Profitable';
+        statusEl.className = 'font-bold text-xs sm:text-sm text-emerald-700';
+      } else if (netBeforeTax >= 0) {
+        statusEl.textContent = 'At Break-Even';
+        statusEl.className = 'font-bold text-xs sm:text-sm text-peacebluedark';
+      } else {
+        statusEl.textContent = 'Below Break-Even';
+        statusEl.className = 'font-bold text-xs sm:text-sm text-rose-600';
+      }
+    }
+
+    [simEvents, simAttendees, simOffline, simOnline, simB2B].forEach((el) => {
+      el.addEventListener('input', updateSimulator);
+    });
+    document.getElementById('resetSimBtn').addEventListener('click', () => {
+      simEvents.value = 8;
+      simAttendees.value = 12;
+      simOffline.value = 32;
+      simOnline.value = 22;
+      simB2B.value = 0;
+      updateSimulator();
+    });
+    updateSimulator();
+  </script>
+</body>
+</html>
